@@ -6,6 +6,7 @@
 - The outlet is on while the appliance runs. You can make it stay on (for a fridge), or stay on through short gaps.
 - Tapping the outlet in the Home app doesn't switch anything: it springs back.
 - Live watts on the tiles need iOS / tvOS `27` or above.
+- If the Home app shows an outlet wrongly, use **Refresh in Apple Home** on that appliance (or on **Everything else**, the Other outlet, in Your appliances). The outlet is published again as a new one, so put it back in its room afterwards.
 - An appliance added from a device the plugin reads (a Shelly plug or a Matter plug) starts without an outlet of its own, as the device is often in Apple Home already. Turn one on in its Edit panel.
 
 ### HomeKit running tiles (optional)
@@ -19,6 +20,11 @@ In an appliance's Edit panel you can add a HomeKit tile that shows when it is ru
 ### Cheap Power Now (optional)
 
 With a time-of-use plan, a **Cheap Power Now** occupancy sensor is on during your cheapest hours, for automations.
+
+### Running long and Over Budget (optional)
+
+- **Running long**: turn it on in an appliance's Edit panel. A tile comes on, and a line is logged, when that appliance runs far longer than usual.
+- **Over Budget**: set a budget for each bill under **Settings → Electricity plan**, and a tile is on while this bill is heading over its budget.
 
 ### What the bridge needs
 
