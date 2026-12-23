@@ -10,7 +10,7 @@ The plugin only talks to home-network addresses: private IP addresses (like `192
 
 ### Reading whole-house power failed: can't reach the Shelly EM
 
-The plugin could not reach the meter. It keeps trying every second, and logs this at most every 5 minutes.
+The plugin could not reach the meter. It keeps trying every few seconds (every 10 seconds after a while), and logs this at most every 5 minutes.
 
 - Check the meter is on, and still has the same address. A fixed address (a DHCP reservation on your router) stops this happening. Or use its `.local` name.
 - To check Homebridge can reach it, run this on the Homebridge computer (with your meter's address). It should print some JSON:
@@ -27,7 +27,7 @@ Shellys with device authentication turned on can't be read. Turn it off in the S
 
 ### Matter is off for this plugin's bridge
 
-The outlets need Matter. Turn on Matter for the bridge this plugin runs on: the main bridge (Homebridge UI → Settings), or the plugin's own child bridge (Plugins → ⋮ → Bridge Settings). Then restart. This needs Homebridge `v2.4` or above.
+The outlets need Matter. Turn on Matter for the bridge this plugin runs on: the main bridge (Homebridge UI → Settings), or the plugin's own child bridge (Plugins → ⋮ → Child Bridge Config). Then restart. This needs Homebridge `v2.4` or above.
 
 ### Running tiles and "Cheap Power Now" need HomeKit (HAP) turned on
 
@@ -45,7 +45,7 @@ Something else on the Homebridge computer uses that port. Set another `webPort` 
 
 Someone typed a wrong PIN five times. That device has to wait 10 minutes. If it wasn't you, consider a new PIN.
 
-### Web page: 20 wrong PINs within 10 minutes; signing in is paused for everyone
+### Web page: 30 wrong PINs in 10 minutes from this network; signing in is paused for everyone
 
 Many wrong PINs came in, from one or more devices. Signing in to the web page is paused for 10 minutes. Browsers already signed in keep working. If this keeps happening, set a new, longer PIN, and check nothing on your network is guessing.
 
@@ -62,4 +62,4 @@ The plugin's Matter controller needs matter.js, which npm installs with the plug
 
 ### Could not read the saved data … Starting fresh
 
-`state.json` couldn't be read (for example after a power cut while saving). The plugin starts fresh and keeps the old file as `state.json.bad`. You can restore a backup under **Settings → Data → Import from backup**. See [[Privacy and Data]].
+`state.json` couldn't be read (for example after a power cut while saving). There was no earlier copy to use either, so the plugin starts fresh. The old file is kept as `state.json.bad`. To bring your data back, open **Settings → Data → Backups** and press **Import** next to a backup. See [[Privacy and Data]].
