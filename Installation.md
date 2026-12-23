@@ -1,4 +1,4 @@
-⚠️ The plugin needs Matter turned on for the bridge it runs on (Homebridge `v2.4` or above). Turn it on for the main bridge in Settings, or give the plugin a child bridge with Matter on (Plugins → ⋮ → Bridge Settings), then restart.
+⚠️ The plugin needs Matter turned on for the bridge it runs on (Homebridge `v2.4` or above). Turn it on for the main bridge in Settings, or give the plugin a child bridge with Matter on (Plugins → ⋮ → Child Bridge Config), then restart.
 
 ## 1. Install
 
@@ -16,13 +16,17 @@ sudo npm i -g @homebridge-plugins/homebridge-shelly-energy
 
 ## 2. Configure
 
-If you use the Homebridge UI then the plugin's settings page will appear after installing it. Everything is set up there: the Shelly meter's address, your Shellys and Matter devices, and your electricity plan. No account or credentials are needed.
+If you use the Homebridge UI then the plugin's settings page will appear after installing it. No account or credentials are needed.
+
+1. On a new install, press **Set up the plugin** on the settings page, then restart Homebridge.
+2. Turn on Matter for the plugin's bridge, then restart again.
+3. Set everything up on the settings page: the Shelly meter's address, your Shellys and Matter devices, and your electricity plan.
 
 See the [[Configuration]] page for JSON configuration templates and other optional settings if editing the configuration manually.
 
 ## 3. Restart
 
-And voila, an **Other** outlet *should* appear in the Home app straight away, and each appliance's outlet as you name it.
+And voila, an **Other appliances** outlet *should* appear in the Home app straight away, and each appliance's outlet as you name it.
 
 
 ## Moving from homebridge-shelly-home-energy-monitoring
