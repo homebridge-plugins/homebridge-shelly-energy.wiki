@@ -12,7 +12,7 @@
 Some things to know:
 
 - Steps smaller than the step size (40 W by default, set on the settings page) are ignored.
-- If an appliance's switch-off is missed (for example when two things switch at the same moment), it is taken as stopped once it has run far longer than its usual runs: 3 times its longest recent run, and at least 6 hours. With fewer than 3 runs to go by, after 24 hours.
+- If an appliance's switch-off is missed (for example when two things switch at the same moment), it is taken as stopped once it has run for 4 times its usual run, and at least 6 hours longer than usual. With fewer than 3 runs to go by, after 24 hours.
 
 ### Appliances measured by their own plug
 
@@ -31,4 +31,4 @@ For an on/off device such as a Shelly 1 relay, the plugin compares the whole-hou
 ### Costs and tips
 
 - Add your electricity plan (a flat rate or time-of-use periods, a daily charge, and tax) on the settings page. The plugin then shows the cost per day and per hour.
-- **Ways to save** shows tips worked out from your own readings, each with its saving per week, month and year. For example: moving an appliance to cheaper hours, standby use, an always-on load that went up, or runs getting longer. There are no generic tips.
+- **Ways to save** shows tips worked out from your own readings, most with a saving per week, month and year. For example: moving an appliance to cheaper hours, standby use, an always-on load that went up, or runs getting longer. There are no generic tips.
