@@ -7,8 +7,8 @@ The plugin can read Matter plugs and hubs that are already in Apple Home, for ex
 It joins each device as a **second controller** (Matter calls this multi-admin). The device stays in Apple Home and keeps working there.
 
 1. In the Home app, open the device's settings and choose **Turn On Pairing Mode**. Copy the 11-digit code.
-2. On the plugin's settings page, open **Settings → Shellys and Matter devices**, add a Matter device, and paste the code. Codes last 15 minutes.
-3. The device then shows as connected, with its parts listed.
+2. On the plugin's settings page, open **Appliances → + Add a device**. Under **Add a Matter device**, type a name, paste the code and press **Add**. Codes last 15 minutes.
+3. The device then shows as connected, with its parts listed. Press **Track** next to it under **Found, not set up yet**.
 
 Things to know:
 
