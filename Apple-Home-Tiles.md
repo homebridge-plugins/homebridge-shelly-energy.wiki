@@ -1,12 +1,13 @@
 ## Apple Home Tiles
 
-### Matter outlets (always)
+### Matter outlets
 
-- Each appliance shows as a **Matter outlet** with its live watts and its energy. There is also an **Other** outlet for what the appliances don't explain, so the outlets add up to the whole house.
-- The outlet is on while the appliance runs. You can make it stay on (for a fridge), or stay on through short gaps.
+- Each appliance shows as a **Matter outlet** with its live watts and its energy. There is also an **Other appliances** outlet for what the appliances don't explain, so the outlets add up to the whole house.
+- The outlet is on while the appliance runs. You can make it stay on (for a fridge), or stay on through short gaps. An outlet set this way shows its average watts over the last day, not its live watts.
+- You can turn any outlet off in its Edit panel.
 - Tapping the outlet in the Home app doesn't switch anything: it springs back.
 - Live watts on the tiles need iOS / tvOS `27` or above.
-- If the Home app shows an outlet wrongly, use **Refresh in Apple Home** on that appliance (or on **Everything else**, the Other outlet, in Your appliances). The outlet is published again as a new one, so put it back in its room afterwards.
+- If the Home app shows an outlet wrongly, use **Refresh in Apple Home** on that appliance (or on **Everything else**, the Other appliances outlet, in Your appliances). The outlet is published again as a new one, so put it back in its room afterwards.
 - An appliance added from a device the plugin reads (a Shelly plug or a Matter plug) starts without an outlet of its own, as the device is often in Apple Home already. Turn one on in its Edit panel.
 
 ### HomeKit running tiles (optional)
@@ -23,8 +24,8 @@ With a time-of-use plan, a **Cheap Power Now** occupancy sensor is on during you
 
 ### Running long and Over Budget (optional)
 
-- **Running long**: turn it on in an appliance's Edit panel. A tile comes on, and a line is logged, when that appliance runs far longer than usual.
-- **Over Budget**: set a budget for each bill under **Settings → Electricity plan**, and a tile is on while this bill is heading over its budget.
+- **Running long**: turn on **Alert** in an appliance's Edit panel. A tile comes on when it runs for more than twice its usual time (and at least 30 minutes over). The log says so for every appliance.
+- **Over Budget**: under **Settings → Electricity plan**, add your prices and a budget, and tick **Over Budget**. The tile is on while this bill is heading over its budget.
 
 ### What the bridge needs
 
